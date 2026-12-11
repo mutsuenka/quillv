@@ -1,0 +1,21 @@
+# OS
+node_modules/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# AI assistant memory and settings
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.codex/
+.gemini/
+GEMINI.md
+.github/copilot-instructions.md
+memory/

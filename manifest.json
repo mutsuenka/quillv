@@ -1,0 +1,42 @@
+{
+  "id": "quill",
+  "name": "Quill",
+  "version": "1.0.0",
+  "author": "mutsuenka",
+  "repo": "mutsuenka/quillv",
+  "description": "Posts with a title and a body on a timeline, like a personal Tumblr. Each post is its own Markdown file.",
+  "icon": "feather",
+  "tint": "purple",
+  "category": "writing",
+  "disclosures": {},
+  "forAgents": "A post the user wants to write, with a title (longer than a passing thought): `quill.add`. Their posts: `quill.list`.",
+  "blocks": {
+    "posts": {
+      "description": "posts on a timeline, newest first, pinned ones on top",
+      "options": {
+        "limit": {
+          "type": "number",
+          "default": 10,
+          "min": 1,
+          "max": 100,
+          "description": "how many posts to show"
+        },
+        "tag": { "type": "string", "description": "only posts with this tag" },
+        "compose": {
+          "type": "boolean",
+          "default": true,
+          "description": "show a box to write a new post above the timeline"
+        }
+      }
+    }
+  },
+  "settings": {
+    "folder": {
+      "type": "string",
+      "default": "Posts",
+      "label": "Folder",
+      "folder": true,
+      "description": "where new posts go"
+    }
+  }
+}
